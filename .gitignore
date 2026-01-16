@@ -1,0 +1,10 @@
+.env
+
+db.json
+curriculos/
+
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
